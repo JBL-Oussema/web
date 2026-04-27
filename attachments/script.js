@@ -21,16 +21,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // ===== NAVBAR QUI CHANGE AU SCROLL =====
-    window.addEventListener('scroll', function() {
-        let nav = document.querySelector('nav');
-        if (window.scrollY > 50) {
-            nav.classList.add('scrolled');
-        } else {
-            nav.classList.remove('scrolled');
-        }
-    });
-
     // ===== ANIMATION CARTES AU SCROLL =====
     let cards = document.querySelectorAll('.card');
     let observer = new IntersectionObserver(function(entries) {
