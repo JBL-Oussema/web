@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoalConnect - Tournois</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+     <nav>
+        <div class="logo" >
+            <a href="index.html"><span>GoalConnect</span></a>
+        </div>
+        <ul>
+            <li><a href="reservation.html">Réservation</a></li>
+            <li><a href="tournois.html">Tournois</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITRE -->
+    <div class="hero" style="padding: 60px 20px;">
+        <h1>Les <span>Tournois</span></h1>
+        <p>Rejoins ou crée un tournoi dans ton quartier</p>
+    </div>
+
+    <!-- TOURNOIS DISPONIBLES -->
+    <section>
+        <h2>Tournois disponibles</h2>
+        <div class="cards" id="liste-tournois">
+
+            <!-- Tournois de base -->
+            <div class="card">
+                <div class="icon">🏆</div>
+                <h3>Tournoi Printemps 2025</h3>
+                <p>📅 15 Mai 2025</p>
+                <p>⚽ Football 5x5</p>
+                <p>👥 8 équipes max</p>
+                <br>
+                <a href="#" class="btn" style="width:100%; text-align:center;">Rejoindre</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">⚽</div>
+                <h3>Tournoi Local</h3>
+                <p>📅 1 Juin 2025</p>
+                <p>⚽ Football 7x7</p>
+                <p>👥 16 équipes max</p>
+                <br>
+                <a href="#" class="btn" style="width:100%; text-align:center;">Rejoindre</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CREER UN TOURNOI -->
+    <section style="background-color: #f5f5f5;">
+        <h2>Créer un tournoi</h2>
+        <div class="form-container">
+            <div class="card">
+                <div class="form-group">
+                    <label>Nom du tournoi</label>
+                    <input type="text" id="nom-tournoi" placeholder="Ex: Cup Quartier Nord">
+                </div>
+                <div class="form-group">
+                    <label>Type de sport</label>
+                    <select id="sport-tournoi">
+                        <option>Football 5x5</option>
+                        <option>Football 7x7</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Date du tournoi</label>
+                    <input type="date" id="date-tournoi">
+                </div>
+                <div class="form-group">
+                    <label>Nombre d'équipes maximum</label>
+                    <select id="equipes-tournoi">
+                        <option>4 équipes</option>
+                        <option>6 équipes</option>
+                        <option>8 équipes</option>
+                        <option>10 équipes</option>
+                        <option>16 équipes</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Description (optionnel)</label>
+                    <textarea rows="3" id="desc-tournoi" placeholder="Décris ton tournoi..."></textarea>
+                </div>
+                <button class="btn" style="width:100%;" onclick="creerTournoi()">
+                    Créer le tournoi
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 GoalConnect — Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

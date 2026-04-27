@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoalConnect - Réservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo" >
+            <a href="index.html"><span>GoalConnect</span></a>
+        </div>
+        <ul>
+            <li><a href="reservation.html">Réservation</a></li>
+            <li><a href="tournois.html">Tournois</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITRE -->
+    <div class="hero" style="padding: 60px 20px;">
+        <h1>Réserver un <span>Terrain</span></h1>
+        <p>Football 5x5 · Football 7x7 </p>
+    </div>
+
+    <!-- FORMULAIRE -->
+    <section>
+        <div class="form-container">
+            <div class="card">
+                <div class="form-group">
+                    <label>Votre nom complet</label>
+                    <input type="text" placeholder="noms et prenoms">
+                </div>
+                <div class="form-group">
+                    <label>Numéro de téléphone</label>
+                    <input type="tel" placeholder="numéro de téléphone">
+                </div>
+                <div class="form-group">
+                    <label>Type de terrain</label>
+                    <select>
+                        <option>Football 5x5</option>
+                        <option>Football 7x7</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label>Heure</label>
+                    <select>
+                        <option>15:00</option>
+                        <option>16:00</option>
+                        <option>17:00</option>
+                        <option>18:00</option>
+                        <option>19:00</option>
+                        <option>20:00</option>
+                        <option>21:00</option>
+                        <option>22:00</option>
+                        <option>23:00</option>
+                        <option>00:00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Durée</label>
+                    <select>
+                        <option>1 heure</option>
+                        <option>2 heures</option>
+                    </select>
+                </div>
+                <button class="btn" style="width:100%;" onclick="confirmerReservation()">
+                    Confirmer la réservation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 GoalConnect — Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoalConnect - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+     <nav>
+        <div class="logo" >
+            <a href="index.html"><span>GoalConnect</span></a>
+        </div>
+        <ul>
+            <li><a href="reservation.html">Réservation</a></li>
+            <li><a href="tournois.html">Tournois</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITRE -->
+    <div class="hero" style="padding: 60px 20px;">
+        <h1>Nous <span>Contacter</span></h1>
+        <p>Une question ? On est là pour vous aider !</p>
+    </div>
+
+    <!-- INFOS + FORMULAIRE -->
+    <section>
+        <div class="cards" style="align-items: flex-start;">
+
+            <!-- Infos contact -->
+            <div class="card" style="width: 300px;">
+                <h3>📍 Nos informations</h3>
+                <br>
+                <p>📧 contact@goalconnect.tn</p>
+                <br>
+                <p>📞 +216 12 345 678</p>
+                <br>
+                <p>📍 Tunis, Tunisie</p>
+                <br>
+                <p>🕐 Lun - Sam : 08h00 - 22h00</p>
+            </div>
+
+            <!-- Formulaire contact -->
+            <div class="card" style="flex: 1; min-width: 300px;">
+                <h3 style="margin-bottom: 20px;">✉️ Envoyer un message</h3>
+                <div class="form-group">
+                    <label>Votre nom</label>
+                    <input type="text" id="contact-nom" placeholder="noms et prenoms">
+                </div>
+                <div class="form-group">
+                    <label>Votre email</label>
+                    <input type="email" id="contact-email" placeholder="votre@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Sujet</label>
+                    <select id="contact-sujet">
+                        <option>Réservation de terrain</option>
+                        <option>Tournoi</option>
+                        <option>Problème technique</option>
+                        <option>Autre</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="4" id="contact-message" placeholder="Écris ton message ici..."></textarea>
+                </div>
+                <button class="btn" style="width:100%;" onclick="envoyerMessage()">
+                    Envoyer le message
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 GoalConnect — Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    background-color: #0a0a0a;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav .logo {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-family: 'Georgia', serif;
+    text-transform: uppercase;
+}
+.logo a {
+    text-decoration: none; 
+    color: inherit;         
+}
+nav .logo span {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    font-family: 'Georgia', serif;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    text-align: center;
+    padding: 120px 20px;
+    border-bottom: 1px solid #222;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+.hero h1 span {
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 4px;
+}
+
+.hero p {
+    font-size: 15px;
+    color: #888888;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* ===== BOUTONS ===== */
+.btn {
+    background-color: #ffffff;
+    color: #0a0a0a;
+    padding: 14px 40px;
+    border: 1px solid #ffffff;
+    font-size: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: 'Georgia', serif;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    margin-left: 15px;
+}
+
+.btn-outline:hover {
+    background-color: #ffffff;
+    color: #0a0a0a;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 80px 60px;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: normal;
+    position: relative;
+}
+
+section h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 1px;
+    background-color: #111;
+    margin: 15px auto 0;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    padding: 35px;
+    width: 280px;
+    text-align: center;
+    transition: all 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    border-color: #111;
+}
+
+.card .icon {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #0a0a0a;
+    color: #555555;
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-top: 1px solid #222;
+}
+
+/* ===== FORMULAIRES ===== */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    font-family: 'Georgia', serif;
+    transition: border 0.3s;
+    outline: none;
+    background-color: #fafafa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #111;
+    background-color: #ffffff;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ===== LIGNE SEPARATRICE ===== */
+.section-dark {
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+.section-dark h2 {
+    color: #ffffff;
+}
+
+.section-dark h2::after {
+    background-color: #ffffff;
+}
+
+.section-dark .card {
+    background-color: #111111;
+    border-color: #222;
+    color: #ffffff;
+}
+
+.section-dark .card p {
+    color: #888;
+}
+
+.section-dark .card:hover {
+    border-color: #ffffff;
+}
+/* ===== EFFETS BOUTONS ===== */
+
+/* Effet quand tu cliques */
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Effet vague au clic */
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.4s ease, height 0.4s ease, opacity 0.4s ease;
+    opacity: 0;
+}
+
+.btn:active::after {
+    width: 300px;
+    height: 300px;
+    opacity: 1;
+}
+
+/* Effet hover sur les boutons noirs */
+.btn-dark {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    border: 1px solid #0a0a0a;
+}
+
+.btn-dark:hover {
+    background-color: transparent;
+    color: #0a0a0a;
+}
+/* ===== ANIMATION VAGUE ===== */
+@keyframes vague {
+    from {
+        transform: scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: scale(30);
+        opacity: 0;
+    }
+}
